@@ -1,0 +1,14 @@
+{
+  "name": " ts-oop-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3"
+  },
+  "private": true
+}

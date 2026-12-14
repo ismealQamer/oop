@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="89639379-b020-4d6a-a75f-eb31e206ed19" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task2-Bank-Account-System/Bank.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task2-Bank-Account-System/BankAccount.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task2-Bank-Account-System/BankErrors.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task2-Bank-Account-System/CurrentAccount.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task2-Bank-Account-System/SavingsAccount.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task2-Bank-Account-System/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task3-Employee-Payroll-System/Employee.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task3-Employee-Payroll-System/EmployeeSubclasses.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task3-Employee-Payroll-System/Enums.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task3-Employee-Payroll-System/Interfaces.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task3-Employee-Payroll-System/Payroll.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task3-Employee-Payroll-System/Repository.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Task3-Employee-Payroll-System/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/task1-library/Book.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/task1-library/Library.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/task1-library/LibraryItem.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/task1-library/Member.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/task1-library/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1435873190902779" />
+      <entry key="MS500" value="1.7084040979119655" />
+      <entry key="S2" value="2.3240513748115825" />
+      <entry key="S5" value="2.6663924859761914" />
+      <entry key="S10" value="2.8201031555005978" />
+      <entry key="S30" value="2.9368442131174683" />
+      <entry key="S60" value="2.970650639697072" />
+      <entry key="M2" value="3.035382759352359" />
+      <entry key="M5" value="3.29880356617951" />
+      <entry key="M10" value="3.549275691724951" />
+      <entry key="M15" value="3.6711715783954513" />
+      <entry key="M30" value="3.8194873528739444" />
+      <entry key="H1" value="3.9053116312482503" />
+      <entry key="H2" value="3.9514923604460077" />
+      <entry key="H4" value="3.9754480824426026" />
+      <entry key="D1" value="3.995865982615801" />
+      <entry key="W1" value="3.999408388456135" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9877110690793447" />
+      <entry key="MS500" value="1.6447060510860116" />
+      <entry key="S2" value="2.2921550112637346" />
+      <entry key="S5" value="2.6494310479108285" />
+      <entry key="S10" value="2.8106506254651253" />
+      <entry key="S30" value="2.9334446010270434" />
+      <entry key="S60" value="2.968916051498544" />
+      <entry key="M2" value="3.0344939652843395" />
+      <entry key="M5" value="3.298419007352581" />
+      <entry key="M10" value="3.5490699265574976" />
+      <entry key="M15" value="3.671030044023752" />
+      <entry key="M30" value="3.81941393884213" />
+      <entry key="H1" value="3.9052741591810762" />
+      <entry key="H2" value="3.9514734186731584" />
+      <entry key="H4" value="3.9754385582050444" />
+      <entry key="D1" value="3.9958643876651387" />
+      <entry key="W1" value="3.9994081604182377" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NSljASl6R2qlB9tLD9I9jyPSIZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Node.js.index.ts.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "C:\\Users\\IT_Center\\WebstormProjects\\ ts-oop-practice\\node_modules\\typescript\\lib"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="NodeJSConfigurationType" node-parameters="--import tsx">
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-WS-263.8311.213" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="89639379-b020-4d6a-a75f-eb31e206ed19" name="Changes" comment="" />
+      <created>1797248481862</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797248481862</updated>
+      <workItem from="1797248482905" duration="2529000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
